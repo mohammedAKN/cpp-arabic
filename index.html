@@ -92,16 +92,29 @@
     .lesson[hidden] { display: none; }
     .lesson h2 { margin: 0 0 .75rem; color: var(--navy); font-size: 1.6rem; }
     .lesson p { margin: .5rem 0; }
-    .course-page {
-      display: block;
-      width: 100%;
+    .course-transcript {
       max-width: 900px;
-      height: auto;
       margin: 1rem auto 0;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      background: #fff;
-      box-shadow: 0 8px 28px rgb(18 48 74 / 8%);
+    }
+    .course-transcript h3 {
+      margin: 1.5rem 0 .5rem;
+      color: var(--navy);
+      font-size: 1.2rem;
+    }
+    .course-transcript h4 {
+      margin: 1.25rem 0 .5rem;
+      color: var(--navy);
+    }
+    .course-transcript p { margin: .5rem 0; }
+    .course-transcript ul { padding-inline-start: 1.5rem; }
+    .course-transcript li { margin: .35rem 0; }
+    .course-transcript .exercise {
+      margin: .75rem 0;
+      padding: .75rem 1rem;
+      background: #f4f8fa;
+      border-inline-start: 4px solid var(--blue);
+      border-radius: 8px;
+      font-weight: 700;
     }
     .course-day {
       display: flex;
@@ -506,7 +519,34 @@ int main() {
           <h2 id="day1-title">اليوم 1: أساسيات اللغة</h2>
           <strong>صفحة 1 من 6</strong>
         </div>
-        <img class="course-page" src="assets/course/WhatsApp_Image_2026-12-25_at_1.18.37_PM.jpeg" alt="اليوم 1 - صفحة 1 من 6">
+        <div class="course-transcript">
+          <h3>دورة لغة سي بلس بلس من الصفر إلى الاحتراف</h3>
+          <h4>مقدمة</h4>
+          <p>سي بلس بلس لغة برمجة قوية وسريعة، تُستخدم في بناء الأنظمة والألعاب والبرامج الكبيرة والأدوات الأمنية. هذه الدورة تأخذك خطوة خطوة من أول سطر كود حتى تصير قادراً على بناء مشاريع حقيقية.</p>
+          <p>كل درس فيه شرح بسيط، ثم مثال، ثم تمرين. اكتب الأمثلة بيدك ولا تنسخها فقط، لأن البرمجة تُتعلّم بالممارسة.</p>
+          <h3>المرحلة الأولى: الأساسيات</h3>
+          <h4>الدرس 1: تجهيز بيئة العمل</h4>
+          <p>تحتاج إلى مترجم (Compiler) ومحرر نصوص. أسهل طريقة هي تثبيت مترجم GCC أو برنامج Visual Studio أو Code::Blocks. بعد التثبيت تأكد أن المترجم يعمل بكتابة الأمر <code dir="ltr">g++ --version</code> في الطرفية.</p>
+          <h4>الدرس 2: أول برنامج</h4>
+          <pre><code lang="en" dir="ltr">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    cout &lt;&lt; "مرحبا بالعالم" &lt;&lt; endl;
+    return 0;
+}</code></pre>
+          <p><strong>الشرح:</strong> السطر الأول يستدعي مكتبة الإدخال والإخراج. الدالة <code dir="ltr">main</code> هي نقطة بداية أي برنامج. الأمر <code dir="ltr">cout</code> يطبع النص على الشاشة، و<code dir="ltr">return 0</code> تعني أن البرنامج انتهى بنجاح.</p>
+          <p class="exercise">تمرين: غيّر النص واطبع اسمك.</p>
+          <h4>الدرس 3: المتغيرات وأنواع البيانات</h4>
+          <p>المتغير هو مكان في الذاكرة نخزن فيه قيمة. الأنواع الأساسية:</p>
+          <ul>
+            <li><code dir="ltr">int</code> للأعداد الصحيحة مثل 5 أو 100</li>
+            <li><code dir="ltr">double</code> للأعداد العشرية مثل 3.14</li>
+            <li><code dir="ltr">char</code> للحرف الواحد مثل <code dir="ltr">'A'</code></li>
+            <li><code dir="ltr">bool</code> للقيمة المنطقية <code dir="ltr">true</code> أو <code dir="ltr">false</code></li>
+            <li><code dir="ltr">string</code> للنصوص</li>
+          </ul>
+        </div>
       </section>
 
       <section id="day2" class="lesson" aria-labelledby="day2-title" hidden>
@@ -514,7 +554,39 @@ int main() {
           <h2 id="day2-title">اليوم 2: الإدخال والحسابات</h2>
           <strong>صفحة 2 من 6</strong>
         </div>
-        <img class="course-page" src="assets/course/WhatsApp_Image_2026-12-25_at_1.18.37_PM_1.jpeg" alt="اليوم 2 - صفحة 2 من 6">
+        <div class="course-transcript">
+          <pre><code lang="en" dir="ltr">int age = 20;
+double price = 9.99;
+char grade = 'A';
+bool isStudent = true;
+string name = "Mohammed";</code></pre>
+          <p class="exercise">تمرين: عرّف متغيراً لكل نوع واطبعها كلها.</p>
+          <h3>الدرس 4: الإدخال من المستخدم</h3>
+          <pre><code lang="en" dir="ltr">int number;
+cout &lt;&lt; "ادخل رقماً: ";
+cin &gt;&gt; number;
+cout &lt;&lt; "أدخلت: " &lt;&lt; number &lt;&lt; endl;</code></pre>
+          <p>الأمر <code dir="ltr">cin</code> يقرأ ما يكتبه المستخدم ويخزنه في المتغير.</p>
+          <p class="exercise">تمرين: اطلب من المستخدم رقمين واطبع مجموعهما.</p>
+          <h3>الدرس 5: العمليات الحسابية</h3>
+          <p>العمليات هي الجمع <code dir="ltr">+</code> والطرح <code dir="ltr">-</code> والضرب <code dir="ltr">*</code> والقسمة <code dir="ltr">/</code> وباقي القسمة <code dir="ltr">%</code>.</p>
+          <pre><code lang="en" dir="ltr">int a = 10, b = 3;
+cout &lt;&lt; a + b &lt;&lt; endl;  // 13
+cout &lt;&lt; a / b &lt;&lt; endl;  // 3 لأن القسمة بين عددين صحيحين
+cout &lt;&lt; a % b &lt;&lt; endl;  // 1</code></pre>
+          <p><strong>انتبه:</strong> قسمة عددين صحيحين تعطي عدداً صحيحاً. إذا أردت ناتجاً عشرياً استخدم <code dir="ltr">double</code>.</p>
+          <h3>الدرس 6: الشروط</h3>
+          <pre><code lang="en" dir="ltr">int score = 75;
+if (score &gt;= 90) {
+    cout &lt;&lt; "ممتاز";
+} else if (score &gt;= 60) {
+    cout &lt;&lt; "ناجح";
+} else {
+    cout &lt;&lt; "راسب";
+}</code></pre>
+          <p>عوامل المقارنة: <code dir="ltr">==</code> و<code dir="ltr">!=</code> و<code dir="ltr">&gt;</code> و<code dir="ltr">&lt;</code> و<code dir="ltr">&gt;=</code> و<code dir="ltr">&lt;=</code>. وعوامل الربط: <code dir="ltr">&amp;&amp;</code> تعني «و»، و<code dir="ltr">||</code> تعني «أو»، و<code dir="ltr">!</code> تعني «ليس».</p>
+          <p class="exercise">تمرين: اطلب من المستخدم عمره واطبع إن كان بالغاً أو قاصراً.</p>
+        </div>
       </section>
 
       <section id="day3" class="lesson" aria-labelledby="day3-title" hidden>
@@ -522,7 +594,42 @@ int main() {
           <h2 id="day3-title">اليوم 3: الشروط والحلقات</h2>
           <strong>صفحة 3 من 6</strong>
         </div>
-        <img class="course-page" src="assets/course/WhatsApp_Image_2026-12-25_at_1.18.38_PM.jpeg" alt="اليوم 3 - صفحة 3 من 6">
+        <div class="course-transcript">
+          <h3>الدرس 7: جملة switch</h3>
+          <pre><code lang="en" dir="ltr">int day = 3;
+switch (day) {
+    case 1: cout &lt;&lt; "السبت"; break;
+    case 2: cout &lt;&lt; "الأحد"; break;
+    case 3: cout &lt;&lt; "الاثنين"; break;
+    default: cout &lt;&lt; "يوم آخر";
+}</code></pre>
+          <p>لا تنسَ <code dir="ltr">break</code> وإلا يكمل البرنامج إلى الحالة التالية.</p>
+          <h3>الدرس 8: الحلقات التكرارية</h3>
+          <pre><code lang="en" dir="ltr">for (int i = 1; i &lt;= 5; i++) {
+    cout &lt;&lt; i &lt;&lt; endl;
+}
+
+int n = 0;
+while (n &lt; 3) {
+    cout &lt;&lt; n &lt;&lt; endl;
+    n++;
+}
+
+do {
+    cout &lt;&lt; "مرة واحدة على الأقل" &lt;&lt; endl;
+} while (false);</code></pre>
+          <p>حلقة <code dir="ltr">for</code> تستخدم عندما تعرف عدد التكرارات. حلقة <code dir="ltr">while</code> يعتمد التكرار فيها على شرط. وحلقة <code dir="ltr">do while</code> تنفذ مرة واحدة على الأقل.</p>
+          <p class="exercise">تمرين: اطبع جدول الضرب للعدد 7.</p>
+          <h4>شرح مفصل: حلقة while</h4>
+          <p>حلقة <code dir="ltr">while</code> تفحص الشرط أولاً، وإذا كان صحيحاً تنفذ الكود. تستمر هكذا حتى يصير الشرط خطأ.</p>
+          <pre><code lang="en" dir="ltr">int password = 0;
+while (password != 1234) {
+    cout &lt;&lt; "ادخل الرمز: ";
+    cin &gt;&gt; password;
+}
+cout &lt;&lt; "تم الدخول" &lt;&lt; endl;</code></pre>
+          <p><strong>انتبه:</strong> لازم تغير شيئاً داخل الحلقة يجعل الشرط خطأ، وإلا تدور إلى ما لا نهاية.</p>
+        </div>
       </section>
 
       <section id="day4" class="lesson" aria-labelledby="day4-title" hidden>
@@ -530,7 +637,34 @@ int main() {
           <h2 id="day4-title">اليوم 4: الدوال والمصفوفات</h2>
           <strong>صفحة 4 من 6</strong>
         </div>
-        <img class="course-page" src="assets/course/WhatsApp_Image_2026-12-25_at_1.18.38_PM_1.jpeg" alt="اليوم 4 - صفحة 4 من 6">
+        <div class="course-transcript">
+          <h4>شرح مفصل: حلقة do while</h4>
+          <p>حلقة <code dir="ltr">do while</code> تنفذ الكود أولاً ثم تفحص الشرط. لذلك تعمل مرة واحدة على الأقل، وهي مناسبة للقوائم.</p>
+          <pre><code lang="en" dir="ltr">int choice;
+do {
+    cout &lt;&lt; "1) بدء" &lt;&lt; endl;
+    cout &lt;&lt; "0) خروج" &lt;&lt; endl;
+    cin &gt;&gt; choice;
+} while (choice != 0);</code></pre>
+          <p>لا تنسَ الفاصلة المنقوطة <code dir="ltr">;</code> بعد شرط <code dir="ltr">while</code> في آخرها.</p>
+          <p><strong>الفرق بينهما:</strong> إذا كان الشرط خطأ من البداية، حلقة <code dir="ltr">while</code> لا تنفذ أبداً، أما <code dir="ltr">do while</code> فتنفذ مرة واحدة.</p>
+          <p class="exercise">تمرين: اطلب من المستخدم أرقاماً حتى يدخل 0، ثم اطبع مجموعها. حلّه مرة بحلقة <code dir="ltr">while</code> ومرة بحلقة <code dir="ltr">do while</code>.</p>
+          <h3>المرحلة الثانية: الدوال والمصفوفات والمؤشرات</h3>
+          <h4>الدرس 9: الدوال</h4>
+          <p>الدالة مجموعة أوامر تعطيها اسماً وتستدعيها وقت ما تريد. هذا يجنبك تكرار الكود.</p>
+          <pre><code lang="en" dir="ltr">int add(int a, int b) {
+    return a + b;
+}
+
+int main() {
+    cout &lt;&lt; add(5, 3) &lt;&lt; endl;  // 8
+    return 0;
+}</code></pre>
+          <p>النوع قبل الاسم هو نوع القيمة المرجعة. إذا لم ترجع الدالة شيئاً فنوعها <code dir="ltr">void</code>.</p>
+          <p class="exercise">تمرين: اكتب دالة تأخذ رقماً وترجع مربعه.</p>
+          <h4>الدرس 10: تمرير المتغيرات بالمرجع</h4>
+          <p>عند تمرير متغير إلى دالة بشكل عادي، تُنسخ قيمته. وإذا أردت أن تغير الدالة المتغير الأصلي فاستخدم المرجع <code dir="ltr">&amp;</code>.</p>
+        </div>
       </section>
 
       <section id="day5" class="lesson" aria-labelledby="day5-title" hidden>
@@ -538,7 +672,37 @@ int main() {
           <h2 id="day5-title">اليوم 5: النصوص والمؤشرات</h2>
           <strong>صفحة 5 من 6</strong>
         </div>
-        <img class="course-page" src="assets/course/WhatsApp_Image_2026-12-25_at_1.18.38_PM_2.jpeg" alt="اليوم 5 - صفحة 5 من 6">
+        <div class="course-transcript">
+          <pre><code lang="en" dir="ltr">void addOne(int &amp;x) {
+    x++;
+}
+
+int n = 5;
+addOne(n);
+cout &lt;&lt; n;  // 6</code></pre>
+          <p class="exercise">تمرين: اكتب دالة <code dir="ltr">swap</code> تبدّل قيمة متغيرين.</p>
+          <h3>الدرس 11: المصفوفات</h3>
+          <p>المصفوفة تخزن عدة قيم من نفس النوع تحت اسم واحد. الفهرسة تبدأ من الصفر.</p>
+          <pre><code lang="en" dir="ltr">int nums[5] = {10, 20, 30, 40, 50};
+cout &lt;&lt; nums[0] &lt;&lt; endl;  // 10
+
+for (int i = 0; i &lt; 5; i++) {
+    cout &lt;&lt; nums[i] &lt;&lt; " ";
+}</code></pre>
+          <p><strong>انتبه:</strong> الوصول إلى فهرس خارج حدود المصفوفة خطأ خطير في سي بلس بلس، وهو أصل كثير من الثغرات الأمنية.</p>
+          <p class="exercise">تمرين: اطلب من المستخدم 5 أرقام وابحث عن أكبرها.</p>
+          <h3>الدرس 12: النصوص (strings)</h3>
+          <pre><code lang="en" dir="ltr">string s = "Hello";
+cout &lt;&lt; s.length() &lt;&lt; endl;  // 5
+cout &lt;&lt; s + " World" &lt;&lt; endl;
+cout &lt;&lt; s[0] &lt;&lt; endl;         // H
+
+string line;
+getline(cin, line);             // قراءة سطر كامل</code></pre>
+          <p class="exercise">تمرين: اقرأ جملة واحسب عدد الحروف الكبيرة فيها.</p>
+          <h3>الدرس 13: المؤشرات (Pointers)</h3>
+          <p>المؤشر متغير يخزن عنوان متغير آخر في الذاكرة. هذه أهم نقطة تفرّق سي بلس بلس عن اللغات الأخرى.</p>
+        </div>
       </section>
 
       <section id="day6" class="lesson" aria-labelledby="day6-title" hidden>
@@ -546,7 +710,24 @@ int main() {
           <h2 id="day6-title">اليوم 6: المراجع والذاكرة الديناميكية</h2>
           <strong>صفحة 6 من 6</strong>
         </div>
-        <img class="course-page" src="assets/course/WhatsApp_Image_2026-12-25_at_1.18.38_PM_3.jpeg" alt="اليوم 6 - صفحة 6 من 6">
+        <div class="course-transcript">
+          <pre><code lang="en" dir="ltr">int x = 10;
+int *p = &amp;x;  // p يحمل عنوان x
+
+cout &lt;&lt; p &lt;&lt; endl;   // العنوان
+cout &lt;&lt; *p &lt;&lt; endl;  // القيمة الموجودة في العنوان، 10
+
+*p = 20;              // صارت x تساوي 20</code></pre>
+          <p>الرمز <code dir="ltr">&amp;</code> يعطيك العنوان، والرمز <code dir="ltr">*</code> يوصلك إلى القيمة.</p>
+          <p class="exercise">تمرين: عرّف مؤشرين لمتغيرين وبدّل قيمتيهما عن طريق المؤشرات.</p>
+          <h3>الدرس 14: الذاكرة الديناميكية</h3>
+          <p>تحجز الذاكرة وقت التشغيل بـ <code dir="ltr">new</code> وتحررها بـ <code dir="ltr">delete</code>.</p>
+          <pre><code lang="en" dir="ltr">int *arr = new int[5];
+arr[0] = 100;
+
+delete[] arr;  // لا تنسَ التحرير</code></pre>
+          <p>إذا نسيت التحرير تحصل على تسرب في الذاكرة (memory leak). لاحقاً سنتعلم المؤشرات الذكية التي تحرر الذاكرة تلقائياً.</p>
+        </div>
       </section>
 
       <section id="l9" class="lesson" aria-labelledby="l9-title" hidden>
