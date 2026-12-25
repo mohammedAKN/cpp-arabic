@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#12304a">
-  <title>تعلّم سي بلس بلس من الصفر</title>
+  <title>أيام دورة سي بلس بلس</title>
   <style>
     :root {
       color-scheme: light;
@@ -165,7 +165,6 @@
       .layout { grid-template-columns: 1fr; gap: 1rem; padding: 1rem; }
       .lesson-nav { padding: .85rem; }
       .lesson-nav ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .lesson-nav li:first-child { grid-column: 1 / -1; }
       .lesson-nav button { height: 100%; }
     }
 
@@ -184,337 +183,24 @@
     <p class="site-owner">Mohammed Baqer Qasim</p>
     <p class="welcome-message">مرحبا بكم طلاب قسم هندسة الامن السيبراني في جامعة الصفوة</p>
     <h1>تعلّم سي بلس بلس من الصفر إلى الاحتراف</h1>
-    <p>دروس قصيرة تساعدك على بناء أساس قوي في البرمجة</p>
+    <p>صفحات الدورة مرتبة حسب الأيام — اختر اليوم لعرض صفحته</p>
   </header>
 
   <div class="layout">
-    <nav class="lesson-nav" aria-label="قائمة الدروس">
-      <h2>محتوى الدورة</h2>
+    <nav class="lesson-nav" aria-label="أيام الدورة وصفحاتها">
+      <h2>أيام الدورة — الصفحات</h2>
       <ul>
-        <li><button type="button" data-lesson="home" aria-controls="home" aria-current="page">الرئيسية</button></li>
-        <li><button type="button" data-lesson="setup" aria-controls="setup">الدرس 0: إعداد بيئة العمل</button></li>
-        <li><button type="button" data-lesson="l1" aria-controls="l1">الدرس 1: أول برنامج</button></li>
-        <li><button type="button" data-lesson="l2" aria-controls="l2">الدرس 2: المتغيرات</button></li>
-        <li><button type="button" data-lesson="l3" aria-controls="l3">الدرس 3: الشروط</button></li>
-        <li><button type="button" data-lesson="l4" aria-controls="l4">الدرس 4: الحلقات</button></li>
-        <li><button type="button" data-lesson="l5" aria-controls="l5">الدرس 5: الإدخال والإخراج</button></li>
-        <li><button type="button" data-lesson="l6" aria-controls="l6">الدرس 6: جملة switch</button></li>
-        <li><button type="button" data-lesson="day1" aria-controls="day1">اليوم 1 — صفحة 1</button></li>
+        <li><button type="button" data-lesson="day1" aria-controls="day1" aria-current="page">اليوم 1 — صفحة 1</button></li>
         <li><button type="button" data-lesson="day2" aria-controls="day2">اليوم 2 — صفحة 2</button></li>
         <li><button type="button" data-lesson="day3" aria-controls="day3">اليوم 3 — صفحة 3</button></li>
         <li><button type="button" data-lesson="day4" aria-controls="day4">اليوم 4 — صفحة 4</button></li>
         <li><button type="button" data-lesson="day5" aria-controls="day5">اليوم 5 — صفحة 5</button></li>
         <li><button type="button" data-lesson="day6" aria-controls="day6">اليوم 6 — صفحة 6</button></li>
-        <li><button type="button" data-lesson="l7" aria-controls="l7">الدرس 7: المصفوفات</button></li>
-        <li><button type="button" data-lesson="l8" aria-controls="l8">الدرس 8: الدوال</button></li>
-        <li><button type="button" data-lesson="l9" aria-controls="l9">الدرس 9: المؤشرات والمراجع</button></li>
-        <li><button type="button" data-lesson="l10" aria-controls="l10">الدرس 10: النصوص المتقدمة</button></li>
-        <li><button type="button" data-lesson="l11" aria-controls="l11">الدرس 11: المتجهات vector</button></li>
-        <li><button type="button" data-lesson="l12" aria-controls="l12">الدرس 12: الأصناف والكائنات</button></li>
-        <li><button type="button" data-lesson="l13" aria-controls="l13">الدرس 13: المنشئات والمدمرات</button></li>
-        <li><button type="button" data-lesson="l14" aria-controls="l14">الدرس 14: التغليف والعضوية الخاصة</button></li>
-        <li><button type="button" data-lesson="l15" aria-controls="l15">الدرس 15: الوراثة</button></li>
-        <li><button type="button" data-lesson="l16" aria-controls="l16">الدرس 16 تعدد الأشكال</button></li>
-        <li><button type="button" data-lesson="l17" aria-controls="l17">الدرس 17: الدوال الافتراضية</button></li>
-        <li><button type="button" data-lesson="l18" aria-controls="l18">الدرس 18: تحميل المعاملات</button></li>
-        <li><button type="button" data-lesson="l19" aria-controls="l19">الدرس 19: القوالب Templates</button></li>
-        <li><button type="button" data-lesson="l20" aria-controls="l20">الدرس 20: مكتبة STL</button></li>
-        <li><button type="button" data-lesson="l21" aria-controls="l21">الدرس 21: الاستثناءات</button></li>
-        <li><button type="button" data-lesson="l22" aria-controls="l22">الدرس 22: المؤشرات الذكية</button></li>
-        <li><button type="button" data-lesson="l23" aria-controls="l23">الدرس 23: الدوال المجهولة Lambda</button></li>
-        <li><button type="button" data-lesson="l24" aria-controls="l24">الدرس 24: الملفات والإدخال الخارجي</button></li>
-        <li><button type="button" data-lesson="l25" aria-controls="l25">الدرس 25: الخيوط والتزامن</button></li>
       </ul>
     </nav>
 
     <main id="main-content" aria-live="polite">
-      <section id="home" class="lesson" aria-labelledby="home-title">
-        <h2 id="home-title">ابدأ رحلتك في تعلم سي بلس بلس</h2>
-        <p>هنا تتعلم سي بلس بلس خطوة خطوة، مع شرح أوضح للأوامر والأسطر وكيفية تشغيل الأمثلة. ابدأ بإعداد بيئة العمل، ثم تابع الدروس بالترتيب.</p>
-        <p class="hint">يمكنك استخدام مفتاح Tab للتنقل بين الدروس.</p>
-      </section>
-
-      <section id="setup" class="lesson" aria-labelledby="setup-title" hidden>
-        <h2 id="setup-title">الدرس 0: إعداد بيئة العمل وتشغيل أول ملف</h2>
-        <p>لكتابة برنامج C++ نحتاج إلى محرر نصوص ومترجم. المحرر يتيح كتابة الملف، أما المترجم فيحوّل الشفرة إلى برنامج يستطيع نظام التشغيل تشغيله. يمكنك استخدام VS Code مع مترجم GCC، أو أي محرر ومترجم تفضلهما.</p>
-
-        <div class="explanation">
-          <h3>1. تثبيت المترجم</h3>
-          <ul>
-            <li><strong>Ubuntu أو Debian:</strong> افتح الطرفية وشغّل <code class="command">sudo apt update</code> لتحديث قائمة الحزم، ثم <code class="command">sudo apt install g++</code> لتثبيت مترجم C++.</li>
-            <li><strong>macOS:</strong> شغّل <code class="command">xcode-select --install</code> في الطرفية لتثبيت أدوات سطر الأوامر التي تتضمن مترجم C++.</li>
-            <li><strong>Windows:</strong> ثبّت MSYS2 من موقعه الرسمي، ثم افتح طرفية UCRT64 واكتب <code class="command">pacman -S --needed mingw-w64-ucrt-x86_64-gcc</code>. الأمر <code dir="ltr">pacman</code> يدير الحزم، و<code dir="ltr">-S</code> يطلب تثبيت الحزمة، و<code dir="ltr">--needed</code> يتجنب إعادة تثبيت ما هو موجود، والاسم الأخير هو حزمة مترجم GCC. استخدم طرفية UCRT64 لتشغيل أوامر الأمثلة، أو جهّز مسار المترجم في محررك.</li>
-          </ul>
-          <p>الأوامر تختلف حسب النظام؛ نفّذ أمر نظامك فقط. قد يطلب منك النظام كلمة المرور أو تأكيد تثبيت الحزم.</p>
-        </div>
-
-        <div class="explanation">
-          <h3>2. تأكد من أن المترجم جاهز</h3>
-          <pre><code lang="en">g++ --version</code></pre>
-          <p><code dir="ltr">g++</code> اسم مترجم GCC للغة C++، و<code dir="ltr">--version</code> خيار يعرض رقم الإصدار. ظهور معلومات الإصدار يعني أن الطرفية تستطيع العثور على المترجم. إذا ظهرت رسالة تفيد بأن الأمر غير معروف، فتحقق من التثبيت أو إعداد <code dir="ltr">PATH</code>.</p>
-        </div>
-
-        <div class="explanation">
-          <h3>3. اكتب البرنامج واحفظه</h3>
-          <p>أنشئ مجلداً للتدرب، وافتحه في محررك، ثم أنشئ ملفاً اسمه <code dir="ltr">main.cpp</code>. اكتب المثال التالي واحفظ الملف قبل الترجمة:</p>
-          <pre><code lang="en">#include &lt;iostream&gt;
-
-int main() {
-    std::cout &lt;&lt; "My first C++ program\n";
-    return 0;
-}</code></pre>
-          <p>الشرح الكامل لكل سطر موجود في الدرس التالي. المهم هنا أن اسم الملف في أمر الترجمة يجب أن يطابق اسم الملف الذي حفظته.</p>
-        </div>
-
-        <div class="explanation">
-          <h3>4. ترجمة الملف وتشغيله</h3>
-          <pre><code lang="en">g++ -std=c++17 -Wall -Wextra -pedantic main.cpp -o program</code></pre>
-          <ul>
-            <li><code dir="ltr">g++</code>: يشغّل مترجم C++.</li>
-            <li><code dir="ltr">-std=c++17</code>: يطلب استخدام معيار C++17، وهو مجموعة قواعد اللغة والميزات المستخدمة لترجمة البرنامج.</li>
-            <li><code dir="ltr">-Wall</code> و<code dir="ltr">-Wextra</code>: يطلبان من المترجم إظهار تحذيرات مفيدة عن أخطاء شائعة أو شفرة مشكوك فيها.</li>
-            <li><code dir="ltr">-pedantic</code>: يطلب تنبيهات إضافية عند استخدام ما لا يتوافق مع المعيار المحدد.</li>
-            <li><code dir="ltr">main.cpp</code>: اسم ملف الشفرة المصدرية الذي نريد ترجمته.</li>
-            <li><code dir="ltr">-o program</code>: يحدد اسم البرنامج الناتج، وهو <code dir="ltr">program</code>؛ وفي Windows قد يظهر باسم <code dir="ltr">program.exe</code>.</li>
-          </ul>
-          <p>إذا نجحت الترجمة، شغّل البرنامج من المجلد نفسه:</p>
-          <pre><code lang="en">./program</code></pre>
-          <p>في طرفية Windows PowerShell استخدم <code dir="ltr">.\program.exe</code>، وفي طرفية MSYS2 UCRT64 استخدم <code dir="ltr">./program.exe</code>. النقطة تعني المجلد الحالي؛ نظام التشغيل لا يبحث دائماً عن البرنامج الحالي تلقائياً.</p>
-          <div class="output"><strong>الناتج المتوقع:</strong> <code>My first C++ program</code></div>
-          <p>إذا ظهر خطأ، اقرأ اسم الملف ورقم السطر في رسالة المترجم، صحح الشفرة، ثم أعد أمر الترجمة. التحذير ليس دائماً خطأ يمنع التشغيل، لكنه إشارة تستحق الفهم.</p>
-        </div>
-      </section>
-
-      <section id="l1" class="lesson" aria-labelledby="l1-title" hidden>
-        <h2 id="l1-title">الدرس 1: أول برنامج</h2>
-        <p>هذا برنامج كامل يطبع جملة على الشاشة. اكتبه في ملف <code dir="ltr">main.cpp</code>، ثم استخدم أمر الترجمة والتشغيل في درس إعداد البيئة:</p>
-        <pre><code lang="en">#include &lt;iostream&gt;
-
-int main() {
-    std::cout &lt;&lt; "Hello, World!" &lt;&lt; '\n';
-    return 0;
-}</code></pre>
-        <div class="explanation">
-          <h3>شرح كل سطر ورمز</h3>
-          <ul>
-            <li><code dir="ltr">#include &lt;iostream&gt;</code>: توجيه للمترجم لإتاحة مكتبة الإدخال والإخراج القياسية، ومنها <code dir="ltr">std::cout</code>. الرمز <code dir="ltr">#</code> يجعلها توجيهاً يعالجه المعالج القبلي قبل الترجمة.</li>
-            <li><code dir="ltr">int main()</code>: تعريف نقطة بدء البرنامج. يبدأ التنفيذ من الدالة <code dir="ltr">main</code>، و<code dir="ltr">int</code> يعني أن الدالة تعيد عدداً صحيحاً إلى نظام التشغيل. القوسان <code dir="ltr">()</code> يحددان قائمة المعاملات، وهي فارغة هنا.</li>
-            <li><code dir="ltr">{</code> و<code dir="ltr">}</code>: يحددان بداية جسم الدالة ونهايته. الأوامر بينهما تنفذ عند استدعاء الدالة.</li>
-            <li><code dir="ltr">std::cout</code>: مخرج النص إلى شاشة الطرفية. <code dir="ltr">std</code> هو نطاق المكتبة القياسية، و<code dir="ltr">::</code> يصل الاسم بالنطاق الذي ينتمي إليه.</li>
-            <li><code dir="ltr">&lt;&lt;</code>: معامل إدراج يرسل النص إلى المخرج؛ يمكن تكراره لإرسال أجزاء متعددة بالترتيب.</li>
-            <li><code dir="ltr">"Hello, World!"</code>: سلسلة نصية حرفية بين علامتي اقتباس مزدوجتين. ما بينهما هو النص الذي سيظهر.</li>
-            <li><code dir="ltr">'\n'</code>: محرف سطر جديد؛ يجعل ما يطبع لاحقاً يظهر في السطر التالي. الاقتباس المفرد هنا لمحرف واحد، أما الاقتباس المزدوج فلنص.</li>
-            <li><code dir="ltr">;</code>: ينهي التعليمة في C++. نضعه بعد تعليمة الطباعة وبعد <code dir="ltr">return</code>، لا بعد تعريف الدالة.</li>
-            <li><code dir="ltr">return 0;</code>: ينهي <code dir="ltr">main</code> ويبلغ نظام التشغيل أن البرنامج انتهى بنجاح. الصفر هو رمز النجاح المعتاد.</li>
-          </ul>
-          <p>المسافات وتوزيع الأسطر يحسّنان القراءة، لكنهما لا يغيران معنى هذا المثال. الأقواس وعلامات الاقتباس والفواصل المنقوطة، في المقابل، جزء من بنية اللغة.</p>
-        </div>
-      </section>
-
-      <section id="l2" class="lesson" aria-labelledby="l2-title" hidden>
-        <h2 id="l2-title">الدرس 2: المتغيرات</h2>
-        <p>المتغير اسم لقيمة يحتفظ بها البرنامج أثناء عمله. هذا المثال يعرّف عدداً صحيحاً ونصاً ثم يطبع قيمتيهما:</p>
-        <pre><code lang="en">#include &lt;iostream&gt;
-#include &lt;string&gt;
-
-int main() {
-    int age = 20;
-    std::string name = "Sara";
-    std::cout &lt;&lt; "Name: " &lt;&lt; name &lt;&lt; ", age: " &lt;&lt; age &lt;&lt; '\n';
-    return 0;
-}</code></pre>
-        <div class="explanation">
-          <h3>شرح الأسطر والمفاهيم</h3>
-          <ul>
-            <li><code dir="ltr">#include &lt;iostream&gt;</code>: يتيح استخدام <code dir="ltr">std::cout</code> للطباعة.</li>
-            <li><code dir="ltr">#include &lt;string&gt;</code>: يتيح نوع النصوص <code dir="ltr">std::string</code>. نضمّن المكتبة التي نستخدمها صراحةً.</li>
-            <li><code dir="ltr">int age = 20;</code>: يعرّف متغيراً اسمه <code dir="ltr">age</code> نوعه <code dir="ltr">int</code> (عدد صحيح) ويهيئه بالقيمة <code dir="ltr">20</code>. علامة <code dir="ltr">=</code> هنا تسند القيمة للمتغير.</li>
-            <li><code dir="ltr">std::string name = "Sara";</code>: ينشئ متغيراً نصياً اسمه <code dir="ltr">name</code> وقيمته الابتدائية <code dir="ltr">Sara</code>.</li>
-            <li>في تعليمة الطباعة، كل <code dir="ltr">&lt;&lt;</code> يضيف الجزء التالي إلى المخرج. النصوص بين علامتي اقتباس ثابتة، أما <code dir="ltr">name</code> و<code dir="ltr">age</code> فيطبعان القيمة المخزنة في المتغيرين.</li>
-            <li>الفاصلة داخل النص <code dir="ltr">", age: "</code> مجرد حرف مطبوع، وليست فاصل معاملات في الشفرة.</li>
-            <li><code dir="ltr">return 0;</code> ينهي البرنامج بنجاح؛ وقد شرحناه بالتفصيل في الدرس السابق.</li>
-          </ul>
-          <p>اختر اسماً يصف القيمة، مثل <code dir="ltr">age</code> أو <code dir="ltr">total</code>. أسماء C++ حساسة لحالة الأحرف، لذلك <code dir="ltr">age</code> و<code dir="ltr">Age</code> اسمان مختلفان.</p>
-        </div>
-      </section>
-
-      <section id="l3" class="lesson" aria-labelledby="l3-title" hidden>
-        <h2 id="l3-title">الدرس 3: الشروط</h2>
-        <p>تسمح جملة <code dir="ltr">if</code> باختيار أوامر بناءً على نتيجة شرط. هذا برنامج كامل يحدد هل العمر 18 سنة أو أكثر:</p>
-        <pre><code lang="en">#include &lt;iostream&gt;
-
-int main() {
-    int age = 20;
-
-    if (age &gt;= 18) {
-        std::cout &lt;&lt; "Adult\n";
-    } else {
-        std::cout &lt;&lt; "Minor\n";
-    }
-
-    return 0;
-}</code></pre>
-        <div class="explanation">
-          <h3>شرح الشرط خطوة بخطوة</h3>
-          <ul>
-            <li>نضمّن <code dir="ltr">&lt;iostream&gt;</code> كي نتمكن من الطباعة، ثم يبدأ التنفيذ من <code dir="ltr">main</code> كما في الدرس الأول.</li>
-            <li><code dir="ltr">int age = 20;</code>: يخزن العمر في متغير صحيح؛ غيّر <code dir="ltr">20</code> لتجربة نتيجة أخرى.</li>
-            <li><code dir="ltr">if (age &gt;= 18)</code>: الكلمة <code dir="ltr">if</code> تعني «إذا»، والشرط داخل القوسين يسأل: هل <code dir="ltr">age</code> أكبر من أو يساوي <code dir="ltr">18</code>؟ تكون النتيجة إما صحيحة أو خاطئة.</li>
-            <li><code dir="ltr">&gt;=</code> يعني «أكبر من أو يساوي». لا تخلطه مع <code dir="ltr">=</code> التي تسند قيمة، أو <code dir="ltr">==</code> التي تختبر تساوي قيمتين.</li>
-            <li>إذا كان الشرط صحيحاً، تنفذ الأوامر داخل القوسين بعد <code dir="ltr">if</code>، فتظهر كلمة <code dir="ltr">Adult</code>.</li>
-            <li><code dir="ltr">else</code> تعني «وإلا». تنفذ كتلتها فقط عندما يكون شرط <code dir="ltr">if</code> خاطئاً، فتظهر كلمة <code dir="ltr">Minor</code>.</li>
-            <li>الأقواس المعقوفة تجمع أوامر كل فرع، و<code dir="ltr">\n</code> ينقل المؤشر إلى سطر جديد. كل تعليمة طباعة تنتهي بـ<code dir="ltr">;</code>.</li>
-            <li>بعد اختيار فرع واحد، يكمل التنفيذ بعد جملة الشرط ويصل إلى <code dir="ltr">return 0;</code>.</li>
-          </ul>
-          <p>يمكن بناء شروط مركبة باستخدام <code dir="ltr">&amp;&amp;</code> («و»)، و<code dir="ltr">||</code> («أو»)، و<code dir="ltr">!</code> («ليس»). ابدأ بمقارنة واحدة كي يسهل التحقق من منطق البرنامج.</p>
-        </div>
-      </section>
-
-      <section id="l4" class="lesson" aria-labelledby="l4-title" hidden>
-        <h2 id="l4-title">الدرس 4: الحلقات</h2>
-        <p>تُستخدم الحلقات لتكرار التعليمات بدلاً من كتابتها عدة مرات. حلقة <code dir="ltr">for</code> مناسبة خصوصاً عندما نعرف عدد مرات التكرار مسبقاً. هذا برنامج كامل يطبع الأعداد من 1 إلى 5:</p>
-        <pre><code lang="en">#include &lt;iostream&gt;
-
-int main() {
-    for (int i = 1; i &lt;= 5; i++) {
-        std::cout &lt;&lt; i &lt;&lt; '\n';
-    }
-    return 0;
-}</code></pre>
-        <div class="explanation">
-          <h3>شرح البرنامج وأجزاء رأس حلقة for</h3>
-          <p>قبل النظر إلى الحلقة، لاحظ أن هذا مثال كامل يمكن ترجمته وتشغيله:</p>
-          <ul>
-            <li><code dir="ltr">#include &lt;iostream&gt;</code> يضمّن مكتبة الإخراج اللازمة لاستخدام <code dir="ltr">std::cout</code>.</li>
-            <li><code dir="ltr">int main() {</code> يعرّف نقطة بدء البرنامج ويفتح جسمها؛ ينفذ البرنامج الأوامر داخله بالترتيب.</li>
-            <li><code dir="ltr">return 0;</code> ينهي البرنامج بعد انتهاء الحلقة ويعيد رمز النجاح.</li>
-            <li>الأقواس المعقوفة الخارجية تحيط بجسم <code dir="ltr">main</code>، والداخلية تحيط بالأمر الذي يتكرر. المسافة البادئة تساعدك على رؤية هذا التداخل.</li>
-          </ul>
-          <p>أما رأس الحلقة فهو ما بين القوسين بعد <code dir="ltr">for</code>، وفيه ثلاثة أجزاء تفصل بينها فاصلتان منقوطتان:</p>
-          <ol>
-            <li><code dir="ltr">int i = 1</code> — <strong>التهيئة:</strong> إنشاء عدّاد اسمه <code dir="ltr">i</code> وقيمته الأولى <code dir="ltr">1</code>. تحدث مرة واحدة فقط قبل بدء التكرار.</li>
-            <li><code dir="ltr">i &lt;= 5</code> — <strong>الشرط:</strong> قبل كل تكرار، يفحص البرنامج هل <code dir="ltr">i</code> أصغر من أو يساوي <code dir="ltr">5</code>. إذا كان الشرط صحيحاً ينفّذ جسم الحلقة، وإذا كان خاطئاً يخرج منها.</li>
-            <li><code dir="ltr">i++</code> — <strong>التحديث:</strong> بعد تنفيذ الجسم، يزيد قيمة <code dir="ltr">i</code> بمقدار واحد. وهو اختصار لـ<code dir="ltr">i = i + 1</code>.</li>
-          </ol>
-          <p>الفاصلة المنقوطة الأولى تفصل التهيئة عن الشرط، والثانية تفصل الشرط عن التحديث. لا تضع فاصلة منقوطة بعد القوس الأخير؛ فهذا قد يجعل جسم الحلقة فارغاً.</p>
-        </div>
-        <div class="explanation">
-          <h3>ماذا يحدث في كل دورة؟</h3>
-          <ol>
-            <li>تبدأ <code dir="ltr">i</code> بالقيمة 1؛ الشرط <code dir="ltr">1 &lt;= 5</code> صحيح، فتطبع الحلقة 1 ثم تزيد العداد إلى 2.</li>
-            <li>تتكرر العملية للقيم 2 و3 و4 و5؛ في كل مرة يطبع الجسم قيمة <code dir="ltr">i</code> ثم يحدث <code dir="ltr">i++</code>.</li>
-            <li>بعد طباعة 5 وزيادة العداد يصبح <code dir="ltr">i</code> مساوياً 6. الشرط <code dir="ltr">6 &lt;= 5</code> خاطئ، لذلك تنتهي الحلقة.</li>
-          </ol>
-          <div class="output"><strong>الناتج:</strong><br><code>1<br>2<br>3<br>4<br>5</code></div>
-          <ul>
-            <li><code dir="ltr">std::cout &lt;&lt; i</code> يطبع القيمة الحالية للعداد، لا اسم المتغير نفسه.</li>
-            <li><code dir="ltr">'\n'</code> يطبع محرف سطر جديد بعد كل عدد.</li>
-            <li><code dir="ltr">;</code> ينهي تعليمة الطباعة في جسم الحلقة.</li>
-            <li>المتغير <code dir="ltr">i</code> معرّف داخل رأس الحلقة، لذلك ينتهي نطاقه بعد الحلقة ولا يستخدم خارجها.</li>
-          </ul>
-          <p><strong>حدود التكرار مهمة:</strong> استخدام <code dir="ltr">i &lt; 5</code> بدلاً من <code dir="ltr">i &lt;= 5</code> يطبع من 1 إلى 4 فقط. اختر المقارنة بما يطابق الحد الذي تريده.</p>
-        </div>
-        <div class="explanation">
-          <h3>مثال: حساب مجموع الأعداد من 1 إلى 5</h3>
-          <pre><code lang="en">#include &lt;iostream&gt;
-
-int main() {
-    int total = 0;
-
-    for (int i = 1; i &lt;= 5; i++) {
-        total += i;
-    }
-
-    std::cout &lt;&lt; "Total: " &lt;&lt; total &lt;&lt; '\n';
-    return 0;
-}</code></pre>
-          <ul>
-            <li><code dir="ltr">#include &lt;iostream&gt;</code> يتيح الطباعة، و<code dir="ltr">int main()</code> يحدد نقطة بدء البرنامج.</li>
-            <li><code dir="ltr">int total = 0;</code> ينشئ متغير المجموع ويبدأه بصفر حتى تكون له قيمة معروفة قبل الجمع.</li>
-            <li>حلقة <code dir="ltr">for</code> تزور القيم من 1 إلى 5، كما شرحنا أعلاه.</li>
-            <li><code dir="ltr">total += i;</code> تضيف قيمة <code dir="ltr">i</code> الحالية إلى <code dir="ltr">total</code>؛ وهي اختصار لـ<code dir="ltr">total = total + i</code>. تذكّر أن <code dir="ltr">+=</code> تعدّل المتغير الموجود على يسارها.</li>
-            <li>بعد اكتمال الحلقة، تطبع <code dir="ltr">std::cout</code> النص الثابت <code dir="ltr">Total: </code> ثم قيمة <code dir="ltr">total</code> ثم سطرًا جديداً.</li>
-            <li><code dir="ltr">return 0;</code> ينهي البرنامج بنجاح.</li>
-          </ul>
-          <p>بعد الدورات الخمس يصبح المجموع 15، ولذلك يكون الناتج <code dir="ltr">Total: 15</code>.</p>
-        </div>
-        <div class="explanation">
-          <h3>أخطاء شائعة وكيفية تجنبها</h3>
-          <ul>
-            <li><strong>حلقة لا تنتهي:</strong> إذا نسيت تحديث العداد، أو حدّثته بالاتجاه الخطأ، فقد يبقى الشرط صحيحاً للأبد. تأكد أن التحديث يقربك من جعل الشرط خاطئاً.</li>
-            <li><strong>قيمة البداية أو الحد غير صحيحين:</strong> جرّب تتبع أول قيمة وآخر قيمة، واسأل هل تريد تضمين الحد الأخير؛ هذا يحدد استخدام <code dir="ltr">&lt;</code> أو <code dir="ltr">&lt;=</code>.</li>
-            <li><strong>فاصلة منقوطة زائدة:</strong> تجنب كتابة <code dir="ltr">for (...);</code> عندما تريد أن تنفّذ الحلقة كتلة التعليمات التالية؛ الفاصلة المنقوطة تنشئ جسماً فارغاً.</li>
-            <li>عند تداخل حلقتين، استخدم عدّادين مختلفين مثل <code dir="ltr">i</code> و<code dir="ltr">j</code>، وانتبه إلى أن الحلقة الداخلية تكمل تكراراتها لكل دورة من الخارجية.</li>
-          </ul>
-          <p class="hint">جرّب تغيير البداية والحد، ثم اكتب حلقة تطبع الأعداد الزوجية من 2 إلى 10. افحص كل خطوة على الورق قبل تشغيل البرنامج.</p>
-        </div>
-      </section>
-
-      <section id="l5" class="lesson" aria-labelledby="l5-title" hidden>
-        <h2 id="l5-title">الدرس 5: الإدخال والإخراج</h2>
-        <p>يستخدم <code dir="ltr">std::cin</code> لقراءة إدخال المستخدم ويستخدم <code dir="ltr">std::cout</code> لطباعة النتائج:</p>
-        <pre><code lang="en">#include &lt;iostream&gt;
-#include &lt;string&gt;
-
-int main() {
-    std::string name;
-    int age;
-
-    std::cout &lt;&lt; "Enter name: ";
-    std::cin &gt;&gt; name;
-    std::cout &lt;&lt; "Enter age: ";
-    std::cin &gt;&gt; age;
-    std::cout &lt;&lt; "Welcome " &lt;&lt; name &lt;&lt; ", age " &lt;&lt; age &lt;&lt; '\n';
-    return 0;
-}</code></pre>
-      </section>
-
-      <section id="l6" class="lesson" aria-labelledby="l6-title" hidden>
-        <h2 id="l6-title">الدرس 6: جملة switch</h2>
-        <p>تستخدم <code dir="ltr">switch</code> لاختيار تنفيذ فرع من عدة خيارات ثابتة:</p>
-        <pre><code lang="en">int grade = 2;
-
-switch (grade) {
-    case 1:
-        std::cout &lt;&lt; "Excellent\n";
-        break;
-    case 2:
-        std::cout &lt;&lt; "Good\n";
-        break;
-    default:
-        std::cout &lt;&lt; "Unknown grade\n";
-}</code></pre>
-        <p class="hint">لا تنسَ استعمال <code dir="ltr">break</code> لمنع انتقال التنفيذ إلى الحالة التالية.</p>
-      </section>
-
-      <section id="l7" class="lesson" aria-labelledby="l7-title" hidden>
-        <h2 id="l7-title">الدرس 7: المصفوفات</h2>
-        <p>المصفوفة تخزن مجموعة من القيم من النوع نفسه، ويبدأ فهرس العناصر من الصفر:</p>
-        <pre><code lang="en">int numbers[] = {10, 20, 30, 40};
-
-for (int i = 0; i &lt; 4; i++) {
-    std::cout &lt;&lt; numbers[i] &lt;&lt; '\n';
-}</code></pre>
-        <p class="hint">مثال احترافي حديث: استخدم <code dir="ltr">std::array</code> أو <code dir="ltr">std::vector</code> عندما تحتاج عدد عناصر ديناميكي وآماناً أعلى.</p>
-      </section>
-
-      <section id="l8" class="lesson" aria-labelledby="l8-title" hidden>
-        <h2 id="l8-title">الدرس 8: الدوال</h2>
-        <p>الدالة تجزّئ البرنامج إلى أجزاء قابلة لإعادة الاستخدام:</p>
-        <pre><code lang="en">#include &lt;iostream&gt;
-
-int add(int a, int b) {
-    return a + b;
-}
-
-int main() {
-    int result = add(5, 7);
-    std::cout &lt;&lt; result &lt;&lt; '\n';
-    return 0;
-}</code></pre>
-      </section>
-
-      <section id="day1" class="lesson" aria-labelledby="day1-title" hidden>
+      <section id="day1" class="lesson" aria-labelledby="day1-title">
         <div class="course-day">
           <h2 id="day1-title">اليوم 1: أساسيات اللغة</h2>
           <strong>صفحة 1 من 6</strong>
@@ -548,7 +234,6 @@ int main() {
           </ul>
         </div>
       </section>
-
       <section id="day2" class="lesson" aria-labelledby="day2-title" hidden>
         <div class="course-day">
           <h2 id="day2-title">اليوم 2: الإدخال والحسابات</h2>
@@ -588,7 +273,6 @@ if (score &gt;= 90) {
           <p class="exercise">تمرين: اطلب من المستخدم عمره واطبع إن كان بالغاً أو قاصراً.</p>
         </div>
       </section>
-
       <section id="day3" class="lesson" aria-labelledby="day3-title" hidden>
         <div class="course-day">
           <h2 id="day3-title">اليوم 3: الشروط والحلقات</h2>
@@ -631,7 +315,6 @@ cout &lt;&lt; "تم الدخول" &lt;&lt; endl;</code></pre>
           <p><strong>انتبه:</strong> لازم تغير شيئاً داخل الحلقة يجعل الشرط خطأ، وإلا تدور إلى ما لا نهاية.</p>
         </div>
       </section>
-
       <section id="day4" class="lesson" aria-labelledby="day4-title" hidden>
         <div class="course-day">
           <h2 id="day4-title">اليوم 4: الدوال والمصفوفات</h2>
@@ -666,7 +349,6 @@ int main() {
           <p>عند تمرير متغير إلى دالة بشكل عادي، تُنسخ قيمته. وإذا أردت أن تغير الدالة المتغير الأصلي فاستخدم المرجع <code dir="ltr">&amp;</code>.</p>
         </div>
       </section>
-
       <section id="day5" class="lesson" aria-labelledby="day5-title" hidden>
         <div class="course-day">
           <h2 id="day5-title">اليوم 5: النصوص والمؤشرات</h2>
@@ -704,7 +386,6 @@ getline(cin, line);             // قراءة سطر كامل</code></pre>
           <p>المؤشر متغير يخزن عنوان متغير آخر في الذاكرة. هذه أهم نقطة تفرّق سي بلس بلس عن اللغات الأخرى.</p>
         </div>
       </section>
-
       <section id="day6" class="lesson" aria-labelledby="day6-title" hidden>
         <div class="course-day">
           <h2 id="day6-title">اليوم 6: المراجع والذاكرة الديناميكية</h2>
@@ -729,286 +410,8 @@ delete[] arr;  // لا تنسَ التحرير</code></pre>
           <p>إذا نسيت التحرير تحصل على تسرب في الذاكرة (memory leak). لاحقاً سنتعلم المؤشرات الذكية التي تحرر الذاكرة تلقائياً.</p>
         </div>
       </section>
-
-      <section id="l9" class="lesson" aria-labelledby="l9-title" hidden>
-        <h2 id="l9-title">الدرس 9: المؤشرات والمراجع</h2>
-        <p>المؤشر يخزن عنوان متغير، أما المرجع فهو اسم بديل للمتغير نفسه:</p>
-        <pre><code lang="en">int value = 10;
-int* pointer = &amp;value; // عنوان value
-int&amp; reference = value; // مرجع إلى value
-
-*pointer = 20; // يغير value إلى 20
-reference = 30; // يغير value إلى 30
-
-std::cout &lt;&lt; value &lt;&lt; '\n'; // 30</code></pre>
-      </section>
-
-      <section id="l10" class="lesson" aria-labelledby="l10-title" hidden>
-        <h2 id="l10-title">الدرس 10: النصوص المتقدمة</h2>
-        <p>توفر فئة <code dir="ltr">std::string</code> عمليات سهلة للدمج والبحث وتغيير النصوص:</p>
-        <pre><code lang="en">#include &lt;iostream&gt;
-#include &lt;string&gt;
-
-int main() {
-    std::string text = "C++";
-    text += " Programming";
-
-    std::cout &lt;&lt; text &lt;&lt; '\n';
-    std::cout &lt;&lt; "Length: " &lt;&lt; text.length() &lt;&lt; '\n';
-    return 0;
-}</code></pre>
-      </section>
-
-      <section id="l11" class="lesson" aria-labelledby="l11-title" hidden>
-        <h2 id="l11-title">الدرس 11: المتجهات vector</h2>
-        <p><code dir="ltr">std::vector</code> مصفوفة ديناميكية يمكن تغيير عدد عناصرها أثناء تشغيل البرنامج:</p>
-        <pre><code lang="en">#include &lt;iostream&gt;
-#include &lt;vector&gt;
-
-int main() {
-    std::vector&lt;int&gt; numbers = {10, 20, 30};
-    numbers.push_back(40);
-
-    for (int number : numbers) {
-        std::cout &lt;&lt; number &lt;&lt; '\n';
-    }
-    return 0;
-}</code></pre>
-      </section>
-
-      <section id="l12" class="lesson" aria-labelledby="l12-title" hidden>
-        <h2 id="l12-title">الدرس 12: الأصناف والكائنات</h2>
-        <p>الصنف يعرّف نوعاً جديداً يحتوي على البيانات والدوال المرتبطة به:</p>
-        <pre><code lang="en">#include &lt;iostream&gt;
-#include &lt;string&gt;
-
-class Student {
-public:
-    std::string name;
-    int age;
-
-    void introduce() {
-        std::cout &lt;&lt; name &lt;&lt; " is " &lt;&lt; age &lt;&lt; " years old\n";
-    }
-};
-
-int main() {
-    Student student;
-    student.name = "Mohammed";
-    student.age = 20;
-    student.introduce();
-    return 0;
-}</code></pre>
-      </section>
-
-      <section id="l13" class="lesson" aria-labelledby="l13-title" hidden>
-        <h2 id="l13-title">الدرس 13: المنشئات والمدمرات</h2>
-        <p>يُستدعى المنشئ عند إنشاء الكائن ويُستدعى المدمر عند تدميره لتنظيف الموارد:</p>
-        <pre><code lang="en">class Counter {
-    int value;
-public:
-    Counter(int start) : value(start) {
-        std::cout &lt;&lt; "Created\n";
-    }
-    ~Counter() {
-        std::cout &lt;&lt; "Destroyed\n";
-    }
-};</code></pre>
-      </section>
-
-      <section id="l14" class="lesson" aria-labelledby="l14-title" hidden>
-        <h2 id="l14-title">الدرس 14: التغليف والعضوية الخاصة</h2>
-        <p>يمكن إخفاء البيانات خلف دوال عامة للتحكم بطريقة تعديلها:</p>
-        <pre><code lang="en">class BankAccount {
-private:
-    double balance = 0;
-public:
-    void deposit(double amount) {
-        if (amount &gt; 0) balance += amount;
-    }
-    double getBalance() const {
-        return balance;
-    }
-};</code></pre>
-      </section>
-
-      <section id="l15" class="lesson" aria-labelledby="l15-title" hidden>
-        <h2 id="l15-title">الدرس 15: الوراثة</h2>
-        <p>تسمح الوراثة لصنف باكتساب خصائص و سلوكيات صنف آخر:</p>
-        <pre><code lang="en">class Animal {
-public:
-    void eat() {
-        std::cout &lt;&lt; "Eating\n";
-    }
-};
-
-class Dog : public Animal {
-public:
-    void bark() {
-        std::cout &lt;&lt; "Woof!\n";
-    }
-};</code></pre>
-      </section>
-
-      <section id="l16" class="lesson" aria-labelledby="l16-title" hidden>
-        <h2 id="l16-title">الدرس 16: تعدد الأشكال</h2>
-        <p>يسمح تعدد الأشكال لكائنات الأنواع المختلفة بتنفيذ دالة مشتركة بطرقها الخاصة:</p>
-        <pre><code lang="en">class Shape {
-public:
-    virtual double area() const = 0;
-    virtual ~Shape() = default;
-};
-
-class Circle : public Shape {
-    double radius;
-public:
-    Circle(double r) : radius(r) {}
-    double area() const override {
-        return 3.14159 * radius * radius;
-    }
-};</code></pre>
-      </section>
-
-      <section id="l17" class="lesson" aria-labelledby="l17-title" hidden>
-        <h2 id="l17-title">الدرس 17: الدوال الافتراضية وoverride</h2>
-        <p>تحدد الدوال الافتراضية سلوكاً قابلاً للاستبدال في الأصناف المشتقة:</p>
-        <pre><code lang="en">class Base {
-public:
-    virtual void show() const {
-        std::cout &lt;&lt; "Base\n";
-    }
-};
-
-class Derived : public Base {
-public:
-    void show() const override {
-        std::cout &lt;&lt; "Derived\n";
-    }
-};</code></pre>
-      </section>
-
-      <section id="l18" class="lesson" aria-labelledby="l18-title" hidden>
-        <h2 id="l18-title">الدرس 18: تحميل المعاملات</h2>
-        <p>يمكنك تعريف سلوك معاملات مثل <code dir="ltr">+</code> لأنواعك المعرفة:</p>
-        <pre><code lang="en">class Point {
-public:
-    int x, y;
-    Point operator+(const Point&amp; other) const {
-        return {x + other.x, y + other.y};
-    }
-};
-
-Point a{1, 2}, b{3, 4};
-Point c = a + b;</code></pre>
-      </section>
-
-      <section id="l19" class="lesson" aria-labelledby="l19-title" hidden>
-        <h2 id="l19-title">الدرس 19: القوالب Templates</h2>
-        <p>القوالب تكتب دوال وأصنافاً تعمل مع أنواع متعددة دون تكرار الكود:</p>
-        <pre><code lang="en">template &lt;typename T&gt;
-T maximum(T a, T b) {
-    return (a &gt; b) ? a : b;
-}
-
-int x = maximum(10, 20);
-double y = maximum(2.5, 1.8);</code></pre>
-      </section>
-
-      <section id="l20" class="lesson" aria-labelledby="l20-title" hidden>
-        <h2 id="l20-title">الدرس 20: مكتبة القوالب القياسية STL</h2>
-        <p>تقدم STL حاويات وخوارزميات جاهزة مثل <code dir="ltr">vector</code> و<code dir="ltr">map</code> و<code dir="ltr">sort</code>:</p>
-        <pre><code lang="en">#include &lt;algorithm&gt;
-#include &lt;vector&gt;
-#include &lt;iostream&gt;
-
-std::vector&lt;int&gt; values = {3, 1, 4, 2};
-std::sort(values.begin(), values.end());
-
-for (int value : values) {
-    std::cout &lt;&lt; value &lt;&lt; ' ';
-}</code></pre>
-      </section>
-
-      <section id="l21" class="lesson" aria-labelledby="l21-title" hidden>
-        <h2 id="l21-title">الدرس 21: معالجة الاستثناءات</h2>
-        <p>تساعد الاستثناءات على التعامل مع الأخطاء التي تتعذر معالجتها مباشرة:</p>
-        <pre><code lang="en">#include &lt;stdexcept&gt;
-#include &lt;iostream&gt;
-
-try {
-    throw std::runtime_error("Something went wrong");
-} catch (const std::exception&amp; error) {
-    std::cout &lt;&lt; error.what() &lt;&lt; '\n';
-}</code></pre>
-      </section>
-
-      <section id="l22" class="lesson" aria-labelledby="l22-title" hidden>
-        <h2 id="l22-title">الدرس 22: المؤشرات الذكية</h2>
-        <p>توفر المؤشرات الذكية إدارة آمنة للذاكرة وتقلل أخطاء التسرب والتدمير المزدوج:</p>
-        <pre><code lang="en">#include &lt;memory&gt;
-
-std::unique_ptr&lt;int&gt; value =
-    std::make_unique&lt;int&gt;(42);
-
-std::cout &lt;&lt; *value &lt;&lt; '\n';
-
-std::shared_ptr&lt;int&gt; shared =
-    std::make_shared&lt;int&gt;(100);</code></pre>
-      </section>
-
-      <section id="l23" class="lesson" aria-labelledby="l23-title" hidden>
-        <h2 id="l23-title">الدرس 23: الدوال المجهولة Lambda</h2>
-        <p>الدوال المجهولة دوال قصيرة تُعرّف عند مكان استخدامها:</p>
-        <pre><code lang="en">#include &lt;algorithm&gt;
-#include &lt;vector&gt;
-
-std::vector&lt;int&gt; values = {1, 2, 3, 4};
-int limit = 2;
-
-values.erase(
-    std::remove_if(values.begin(), values.end(),
-        [limit](int value) { return value &gt; limit; }),
-    values.end()
-);</code></pre>
-      </section>
-
-      <section id="l24" class="lesson" aria-labelledby="l24-title" hidden>
-        <h2 id="l24-title">الدرس 24: العمل مع الملفات</h2>
-        <p>تستخدم <code dir="ltr">ofstream</code> للكتابة و<code dir="ltr">ifstream</code> للقراءة من الملفات النصية:</p>
-        <pre><code lang="en">#include &lt;fstream&gt;
-#include &lt;string&gt;
-
-std::ofstream output("data.txt");
-output &lt;&lt; "Hello C++\n";
-output.close();
-
-std::ifstream input("data.txt");
-std::string line;
-std::getline(input, line);</code></pre>
-      </section>
-
-      <section id="l25" class="lesson" aria-labelledby="l25-title" hidden>
-        <h2 id="l25-title">الدرس 25: الخيوط والتزامن</h2>
-        <p>تتيح المكتبة القياسية تشغيل مهام بالتوازي عبر فئة <code dir="ltr">std::thread</code>:</p>
-        <pre><code lang="en">#include &lt;thread&gt;
-#include &lt;iostream&gt;
-
-void task(int number) {
-    std::cout &lt;&lt; "Task " &lt;&lt; number &lt;&lt; '\n';
-}
-
-int main() {
-    std::thread first(task, 1);
-    std::thread second(task, 2);
-    first.join();
-    second.join();
-    return 0;
-}</code></pre>
-        <p class="hint">احمِ البيانات المشتركة باستخدام <code dir="ltr">std::mutex</code> أو أدوات مزامنة أعلى مستوى.</p>
-      </section>
     </main>
   </div>
-
   <script>
     const buttons = document.querySelectorAll('[data-lesson]');
     const lessons = document.querySelectorAll('.lesson');
