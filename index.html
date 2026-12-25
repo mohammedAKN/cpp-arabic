@@ -116,6 +116,20 @@
       border-radius: 8px;
       font-weight: 700;
     }
+    .examples {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+    }
+    .example {
+      margin: 1rem 0;
+      padding: 1rem;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    .example h4 { margin: 0; color: var(--blue); }
+    .example p { margin: .5rem 0; }
     .course-day {
       display: flex;
       align-items: center;
@@ -232,6 +246,46 @@ int main() {
             <li><code dir="ltr">bool</code> للقيمة المنطقية <code dir="ltr">true</code> أو <code dir="ltr">false</code></li>
             <li><code dir="ltr">string</code> للنصوص</li>
           </ul>
+          <div class="examples">
+            <h3>ثلاثة أمثلة عملية لليوم الأول</h3>
+            <article class="example">
+              <h4>مثال 1: تخزين معلومات طالب</h4>
+              <pre><code lang="en" dir="ltr">#include &lt;iostream&gt;
+#include &lt;string&gt;
+using namespace std;
+
+int main() {
+    string name = "Ali";
+    int age = 18;
+    cout &lt;&lt; name &lt;&lt; " is " &lt;&lt; age &lt;&lt; " years old\n";
+}</code></pre>
+              <p><strong>الشرح:</strong> يخزن <code dir="ltr">name</code> نصاً و<code dir="ltr">age</code> عدداً صحيحاً، ثم يطبع القيمتين. الناتج: <code dir="ltr">Ali is 18 years old</code>.</p>
+            </article>
+            <article class="example">
+              <h4>مثال 2: حساب مساحة مستطيل</h4>
+              <pre><code lang="en" dir="ltr">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    double width = 4.5;
+    double height = 3.0;
+    cout &lt;&lt; "Area = " &lt;&lt; width * height &lt;&lt; '\n';
+}</code></pre>
+              <p><strong>الشرح:</strong> نستخدم <code dir="ltr">double</code> لأن الأبعاد قد تكون عشرية، ومساحة المستطيل تساوي العرض مضروباً في الارتفاع. الناتج <code dir="ltr">13.5</code>.</p>
+            </article>
+            <article class="example">
+              <h4>مثال 3: تحويل الدقائق إلى ساعات ودقائق</h4>
+              <pre><code lang="en" dir="ltr">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int minutes = 135;
+    cout &lt;&lt; minutes / 60 &lt;&lt; " hours and "
+         &lt;&lt; minutes % 60 &lt;&lt; " minutes\n";
+}</code></pre>
+              <p><strong>الشرح:</strong> القسمة الصحيحة <code dir="ltr">/</code> تعطي عدد الساعات، وباقي القسمة <code dir="ltr">%</code> يعطي الدقائق المتبقية. الناتج ساعتان و15 دقيقة.</p>
+            </article>
+          </div>
         </div>
       </section>
       <section id="day2" class="lesson" aria-labelledby="day2-title" hidden>
@@ -271,6 +325,48 @@ if (score &gt;= 90) {
 }</code></pre>
           <p>عوامل المقارنة: <code dir="ltr">==</code> و<code dir="ltr">!=</code> و<code dir="ltr">&gt;</code> و<code dir="ltr">&lt;</code> و<code dir="ltr">&gt;=</code> و<code dir="ltr">&lt;=</code>. وعوامل الربط: <code dir="ltr">&amp;&amp;</code> تعني «و»، و<code dir="ltr">||</code> تعني «أو»، و<code dir="ltr">!</code> تعني «ليس».</p>
           <p class="exercise">تمرين: اطلب من المستخدم عمره واطبع إن كان بالغاً أو قاصراً.</p>
+          <div class="examples">
+            <h3>ثلاثة أمثلة عملية لليوم الثاني</h3>
+            <article class="example">
+              <h4>مثال 1: قراءة رقمين وجمعهما</h4>
+              <pre><code lang="en" dir="ltr">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int first, second;
+    cout &lt;&lt; "Enter two numbers: ";
+    cin &gt;&gt; first &gt;&gt; second;
+    cout &lt;&lt; "Sum = " &lt;&lt; first + second &lt;&lt; '\n';
+}</code></pre>
+              <p><strong>الشرح:</strong> يقرأ <code dir="ltr">cin</code> رقمين بالترتيب، ثم يجمعهما ويطبع النتيجة. عند إدخال <code dir="ltr">7 5</code> تكون النتيجة <code dir="ltr">12</code>.</p>
+            </article>
+            <article class="example">
+              <h4>مثال 2: حساب السعر بعد الضريبة</h4>
+              <pre><code lang="en" dir="ltr">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    double price = 20.0;
+    double taxRate = 0.15;
+    cout &lt;&lt; "Total = " &lt;&lt; price * (1 + taxRate) &lt;&lt; '\n';
+}</code></pre>
+              <p><strong>الشرح:</strong> تمثل <code dir="ltr">taxRate</code> ضريبة 15% بصيغة عشرية. نضرب السعر في <code dir="ltr">1 + taxRate</code> لإضافة الضريبة، فيكون الناتج <code dir="ltr">23</code>.</p>
+            </article>
+            <article class="example">
+              <h4>مثال 3: التحقق من العدد الزوجي</h4>
+              <pre><code lang="en" dir="ltr">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int number = 14;
+    if (number % 2 == 0)
+        cout &lt;&lt; "Even\n";
+    else
+        cout &lt;&lt; "Odd\n";
+}</code></pre>
+              <p><strong>الشرح:</strong> إذا كان باقي قسمة العدد على 2 يساوي صفراً فالعدد زوجي، وإلا فهو فردي. قيمة المثال <code dir="ltr">14</code> تطبع <code dir="ltr">Even</code>.</p>
+            </article>
+          </div>
         </div>
       </section>
       <section id="day3" class="lesson" aria-labelledby="day3-title" hidden>
@@ -313,6 +409,51 @@ while (password != 1234) {
 }
 cout &lt;&lt; "تم الدخول" &lt;&lt; endl;</code></pre>
           <p><strong>انتبه:</strong> لازم تغير شيئاً داخل الحلقة يجعل الشرط خطأ، وإلا تدور إلى ما لا نهاية.</p>
+          <div class="examples">
+            <h3>ثلاثة أمثلة عملية لليوم الثالث</h3>
+            <article class="example">
+              <h4>مثال 1: اختيار عملية باستخدام switch</h4>
+              <pre><code lang="en" dir="ltr">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int choice = 2;
+    switch (choice) {
+        case 1: cout &lt;&lt; "Start\n"; break;
+        case 2: cout &lt;&lt; "Settings\n"; break;
+        default: cout &lt;&lt; "Unknown option\n";
+    }
+}</code></pre>
+              <p><strong>الشرح:</strong> تقارن <code dir="ltr">switch</code> قيمة <code dir="ltr">choice</code> بالحالات. تطبع الحالة الثانية <code dir="ltr">Settings</code>، ويمنع <code dir="ltr">break</code> الانتقال إلى حالة أخرى.</p>
+            </article>
+            <article class="example">
+              <h4>مثال 2: طباعة جدول ضرب 7</h4>
+              <pre><code lang="en" dir="ltr">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    for (int i = 1; i &lt;= 10; i++)
+        cout &lt;&lt; "7 x " &lt;&lt; i &lt;&lt; " = " &lt;&lt; 7 * i &lt;&lt; '\n';
+}</code></pre>
+              <p><strong>الشرح:</strong> تبدأ <code dir="ltr">i</code> من 1 وتزيد حتى 10. في كل دورة يطبع البرنامج حاصل ضرب 7 في قيمة <code dir="ltr">i</code>.</p>
+            </article>
+            <article class="example">
+              <h4>مثال 3: جمع الأعداد حتى إدخال صفر</h4>
+              <pre><code lang="en" dir="ltr">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int number, sum = 0;
+    cin &gt;&gt; number;
+    while (number != 0) {
+        sum += number;
+        cin &gt;&gt; number;
+    }
+    cout &lt;&lt; "Sum = " &lt;&lt; sum &lt;&lt; '\n';
+}</code></pre>
+              <p><strong>الشرح:</strong> تقرأ الحلقة أعداداً وتضيفها إلى <code dir="ltr">sum</code>، وتتوقف عند إدخال صفر. إدخال <code dir="ltr">3 4 2 0</code> يعطي مجموعاً يساوي <code dir="ltr">9</code>.</p>
+            </article>
+          </div>
         </div>
       </section>
       <section id="day4" class="lesson" aria-labelledby="day4-title" hidden>
@@ -347,6 +488,55 @@ int main() {
           <p class="exercise">تمرين: اكتب دالة تأخذ رقماً وترجع مربعه.</p>
           <h4>الدرس 10: تمرير المتغيرات بالمرجع</h4>
           <p>عند تمرير متغير إلى دالة بشكل عادي، تُنسخ قيمته. وإذا أردت أن تغير الدالة المتغير الأصلي فاستخدم المرجع <code dir="ltr">&amp;</code>.</p>
+          <div class="examples">
+            <h3>ثلاثة أمثلة عملية لليوم الرابع</h3>
+            <article class="example">
+              <h4>مثال 1: دالة تحسب مربع عدد</h4>
+              <pre><code lang="en" dir="ltr">#include &lt;iostream&gt;
+using namespace std;
+
+int square(int number) {
+    return number * number;
+}
+
+int main() {
+    cout &lt;&lt; square(5) &lt;&lt; '\n';
+}</code></pre>
+              <p><strong>الشرح:</strong> تستقبل <code dir="ltr">square</code> عدداً صحيحاً وتعيد مربعه باستخدام <code dir="ltr">return</code>. استدعاؤها مع 5 يطبع <code dir="ltr">25</code>.</p>
+            </article>
+            <article class="example">
+              <h4>مثال 2: دالة تتحقق من العدد الزوجي</h4>
+              <pre><code lang="en" dir="ltr">#include &lt;iostream&gt;
+using namespace std;
+
+bool isEven(int number) {
+    return number % 2 == 0;
+}
+
+int main() {
+    cout &lt;&lt; isEven(8) &lt;&lt; '\n';
+}</code></pre>
+              <p><strong>الشرح:</strong> تعيد الدالة قيمة منطقية من النوع <code dir="ltr">bool</code>. تطبع <code dir="ltr">1</code> لأن 8 يقبل القسمة على 2 دون باقٍ.</p>
+            </article>
+            <article class="example">
+              <h4>مثال 3: تبديل قيمتين باستخدام المراجع</h4>
+              <pre><code lang="en" dir="ltr">#include &lt;iostream&gt;
+using namespace std;
+
+void swapValues(int &amp;a, int &amp;b) {
+    int temp = a;
+    a = b;
+    b = temp;
+}
+
+int main() {
+    int x = 3, y = 9;
+    swapValues(x, y);
+    cout &lt;&lt; x &lt;&lt; " " &lt;&lt; y &lt;&lt; '\n';
+}</code></pre>
+              <p><strong>الشرح:</strong> الرمز <code dir="ltr">&amp;</code> يجعل <code dir="ltr">a</code> و<code dir="ltr">b</code> مرجعين إلى المتغيرين الأصليين، فيتبدل محتواهما فعلاً. الناتج <code dir="ltr">9 3</code>.</p>
+            </article>
+          </div>
         </div>
       </section>
       <section id="day5" class="lesson" aria-labelledby="day5-title" hidden>
@@ -384,6 +574,56 @@ getline(cin, line);             // قراءة سطر كامل</code></pre>
           <p class="exercise">تمرين: اقرأ جملة واحسب عدد الحروف الكبيرة فيها.</p>
           <h3>الدرس 13: المؤشرات (Pointers)</h3>
           <p>المؤشر متغير يخزن عنوان متغير آخر في الذاكرة. هذه أهم نقطة تفرّق سي بلس بلس عن اللغات الأخرى.</p>
+          <div class="examples">
+            <h3>ثلاثة أمثلة عملية لليوم الخامس</h3>
+            <article class="example">
+              <h4>مثال 1: إيجاد أكبر عنصر في مصفوفة</h4>
+              <pre><code lang="en" dir="ltr">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int values[] = {4, 12, 7, 3};
+    int largest = values[0];
+    for (int i = 1; i &lt; 4; i++) {
+        if (values[i] &gt; largest)
+            largest = values[i];
+    }
+    cout &lt;&lt; "Largest = " &lt;&lt; largest &lt;&lt; '\n';
+}</code></pre>
+              <p><strong>الشرح:</strong> يبدأ <code dir="ltr">largest</code> بأول عنصر، ثم تفحص الحلقة بقية العناصر وتحدّثه عند العثور على قيمة أكبر. الناتج <code dir="ltr">12</code>.</p>
+            </article>
+            <article class="example">
+              <h4>مثال 2: عدّ حروف العلة في نص</h4>
+              <pre><code lang="en" dir="ltr">#include &lt;iostream&gt;
+#include &lt;string&gt;
+using namespace std;
+
+int main() {
+    string text = "education";
+    int count = 0;
+    for (char letter : text) {
+        if (letter == 'a' || letter == 'e' || letter == 'i'
+            || letter == 'o' || letter == 'u')
+            count++;
+    }
+    cout &lt;&lt; "Vowels = " &lt;&lt; count &lt;&lt; '\n';
+}</code></pre>
+              <p><strong>الشرح:</strong> تمر حلقة <code dir="ltr">for</code> على أحرف النص واحداً واحداً وتزيد العداد إذا كان الحرف من حروف العلة الإنجليزية. في كلمة <code dir="ltr">education</code> النتيجة <code dir="ltr">5</code>.</p>
+            </article>
+            <article class="example">
+              <h4>مثال 3: تعديل قيمة عن طريق مؤشر</h4>
+              <pre><code lang="en" dir="ltr">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int score = 70;
+    int *pointer = &amp;score;
+    *pointer = 95;
+    cout &lt;&lt; score &lt;&lt; '\n';
+}</code></pre>
+              <p><strong>الشرح:</strong> يخزن <code dir="ltr">pointer</code> عنوان <code dir="ltr">score</code>. استخدام <code dir="ltr">*pointer</code> يصل إلى القيمة الموجودة في ذلك العنوان ويغيّرها، لذلك يطبع البرنامج <code dir="ltr">95</code>.</p>
+            </article>
+          </div>
         </div>
       </section>
       <section id="day6" class="lesson" aria-labelledby="day6-title" hidden>
@@ -408,6 +648,49 @@ arr[0] = 100;
 
 delete[] arr;  // لا تنسَ التحرير</code></pre>
           <p>إذا نسيت التحرير تحصل على تسرب في الذاكرة (memory leak). لاحقاً سنتعلم المؤشرات الذكية التي تحرر الذاكرة تلقائياً.</p>
+          <div class="examples">
+            <h3>ثلاثة أمثلة عملية لليوم السادس</h3>
+            <article class="example">
+              <h4>مثال 1: حجز عدد واحد وتحريره</h4>
+              <pre><code lang="en" dir="ltr">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int *value = new int(42);
+    cout &lt;&lt; *value &lt;&lt; '\n';
+    delete value;
+    value = nullptr;
+}</code></pre>
+              <p><strong>الشرح:</strong> ينشئ <code dir="ltr">new int(42)</code> عدداً في الذاكرة الديناميكية ويعيد عنوانه. نستخدم <code dir="ltr">*value</code> لقراءة العدد، ثم نحرره بـ <code dir="ltr">delete</code> ونصفّر المؤشر.</p>
+            </article>
+            <article class="example">
+              <h4>مثال 2: مصفوفة ديناميكية</h4>
+              <pre><code lang="en" dir="ltr">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int *scores = new int[3]{80, 95, 70};
+    int sum = 0;
+    for (int i = 0; i &lt; 3; i++)
+        sum += scores[i];
+    cout &lt;&lt; "Average = " &lt;&lt; sum / 3.0 &lt;&lt; '\n';
+    delete[] scores;
+}</code></pre>
+              <p><strong>الشرح:</strong> يحجز البرنامج مساحة لثلاث علامات، يحسب متوسطها، ثم يحرر المصفوفة باستخدام <code dir="ltr">delete[]</code>. الناتج <code dir="ltr">81.6667</code> تقريباً.</p>
+            </article>
+            <article class="example">
+              <h4>مثال 3: إدارة الذاكرة بأمان باستخدام unique_ptr</h4>
+              <pre><code lang="en" dir="ltr">#include &lt;iostream&gt;
+#include &lt;memory&gt;
+using namespace std;
+
+int main() {
+    unique_ptr&lt;int&gt; value = make_unique&lt;int&gt;(25);
+    cout &lt;&lt; *value &lt;&lt; '\n';
+}</code></pre>
+              <p><strong>الشرح:</strong> يدير <code dir="ltr">unique_ptr</code> الذاكرة تلقائياً؛ تُحرر عند خروج <code dir="ltr">value</code> من النطاق، فلا نحتاج إلى كتابة <code dir="ltr">delete</code>. هذه الطريقة أكثر أماناً من إدارة المؤشر يدوياً.</p>
+            </article>
+          </div>
         </div>
       </section>
     </main>
