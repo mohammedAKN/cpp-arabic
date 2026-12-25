@@ -92,6 +92,28 @@
     .lesson[hidden] { display: none; }
     .lesson h2 { margin: 0 0 .75rem; color: var(--navy); font-size: 1.6rem; }
     .lesson p { margin: .5rem 0; }
+    .course-page {
+      display: block;
+      width: 100%;
+      max-width: 900px;
+      height: auto;
+      margin: 1rem auto 0;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: #fff;
+      box-shadow: 0 8px 28px rgb(18 48 74 / 8%);
+    }
+    .course-day {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: .5rem;
+    }
+    .course-day strong {
+      color: var(--blue);
+      direction: rtl;
+    }
     .hint { margin-top: 1.25rem !important; color: var(--muted); }
     .explanation {
       margin: 1rem 0;
@@ -164,6 +186,12 @@
         <li><button type="button" data-lesson="l4" aria-controls="l4">الدرس 4: الحلقات</button></li>
         <li><button type="button" data-lesson="l5" aria-controls="l5">الدرس 5: الإدخال والإخراج</button></li>
         <li><button type="button" data-lesson="l6" aria-controls="l6">الدرس 6: جملة switch</button></li>
+        <li><button type="button" data-lesson="day1" aria-controls="day1">اليوم 1 — صفحة 1</button></li>
+        <li><button type="button" data-lesson="day2" aria-controls="day2">اليوم 2 — صفحة 2</button></li>
+        <li><button type="button" data-lesson="day3" aria-controls="day3">اليوم 3 — صفحة 3</button></li>
+        <li><button type="button" data-lesson="day4" aria-controls="day4">اليوم 4 — صفحة 4</button></li>
+        <li><button type="button" data-lesson="day5" aria-controls="day5">اليوم 5 — صفحة 5</button></li>
+        <li><button type="button" data-lesson="day6" aria-controls="day6">اليوم 6 — صفحة 6</button></li>
         <li><button type="button" data-lesson="l7" aria-controls="l7">الدرس 7: المصفوفات</button></li>
         <li><button type="button" data-lesson="l8" aria-controls="l8">الدرس 8: الدوال</button></li>
         <li><button type="button" data-lesson="l9" aria-controls="l9">الدرس 9: المؤشرات والمراجع</button></li>
@@ -471,6 +499,54 @@ int main() {
     std::cout &lt;&lt; result &lt;&lt; '\n';
     return 0;
 }</code></pre>
+      </section>
+
+      <section id="day1" class="lesson" aria-labelledby="day1-title" hidden>
+        <div class="course-day">
+          <h2 id="day1-title">اليوم 1: أساسيات اللغة</h2>
+          <strong>صفحة 1 من 6</strong>
+        </div>
+        <img class="course-page" src="assets/course/WhatsApp_Image_2026-12-25_at_1.18.37_PM.jpeg" alt="اليوم 1 - صفحة 1 من 6">
+      </section>
+
+      <section id="day2" class="lesson" aria-labelledby="day2-title" hidden>
+        <div class="course-day">
+          <h2 id="day2-title">اليوم 2: الإدخال والحسابات</h2>
+          <strong>صفحة 2 من 6</strong>
+        </div>
+        <img class="course-page" src="assets/course/WhatsApp_Image_2026-12-25_at_1.18.37_PM_1.jpeg" alt="اليوم 2 - صفحة 2 من 6">
+      </section>
+
+      <section id="day3" class="lesson" aria-labelledby="day3-title" hidden>
+        <div class="course-day">
+          <h2 id="day3-title">اليوم 3: الشروط والحلقات</h2>
+          <strong>صفحة 3 من 6</strong>
+        </div>
+        <img class="course-page" src="assets/course/WhatsApp_Image_2026-12-25_at_1.18.38_PM.jpeg" alt="اليوم 3 - صفحة 3 من 6">
+      </section>
+
+      <section id="day4" class="lesson" aria-labelledby="day4-title" hidden>
+        <div class="course-day">
+          <h2 id="day4-title">اليوم 4: الدوال والمصفوفات</h2>
+          <strong>صفحة 4 من 6</strong>
+        </div>
+        <img class="course-page" src="assets/course/WhatsApp_Image_2026-12-25_at_1.18.38_PM_1.jpeg" alt="اليوم 4 - صفحة 4 من 6">
+      </section>
+
+      <section id="day5" class="lesson" aria-labelledby="day5-title" hidden>
+        <div class="course-day">
+          <h2 id="day5-title">اليوم 5: النصوص والمؤشرات</h2>
+          <strong>صفحة 5 من 6</strong>
+        </div>
+        <img class="course-page" src="assets/course/WhatsApp_Image_2026-12-25_at_1.18.38_PM_2.jpeg" alt="اليوم 5 - صفحة 5 من 6">
+      </section>
+
+      <section id="day6" class="lesson" aria-labelledby="day6-title" hidden>
+        <div class="course-day">
+          <h2 id="day6-title">اليوم 6: المراجع والذاكرة الديناميكية</h2>
+          <strong>صفحة 6 من 6</strong>
+        </div>
+        <img class="course-page" src="assets/course/WhatsApp_Image_2026-12-25_at_1.18.38_PM_3.jpeg" alt="اليوم 6 - صفحة 6 من 6">
       </section>
 
       <section id="l9" class="lesson" aria-labelledby="l9-title" hidden>
